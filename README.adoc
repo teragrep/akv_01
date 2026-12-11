@@ -31,11 +31,11 @@ See the official documentation on https://docs.teragrep.com[docs.teragrep.com].
 // add instructions how people can start to use your project
 === Compile using Maven
 
-The project can be compiled using Maven. It is recommended to use Java 11.
+The project can be compiled using Maven. It is recommended to use Java 25.
 
 [source,bash]
 ----
-$ JAVA_HOME=/usr/lib/jvm/java-11-openjdk mvn clean package
+$ JAVA_HOME=/usr/lib/jvm/java-25-openjdk mvn clean package
 ----
 
 === Use in another project
